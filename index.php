@@ -101,6 +101,25 @@
       });
       return false;
     });
+    $('#under').click(function() {
+      var data = {
+        'request' : $('#request').val(),
+        'action' : $('#action').val(),
+    
+    };
+      $.ajax({
+        type: "POST",
+        url: "squnder.php",
+        data: data,
+      }).success(function(data, dataType) {
+            var smp=document.getElementById("inbox");
+            smp.innerHTML = data;
+
+      }).error(function(XMLHttpRequest, textStatus, errorThrown) {
+        alert('Error : ' + errorThrown);
+      });
+      return false;
+    });
     $('#select').click(function() {
       var data = {
         'request' : $('#request').val(),
@@ -250,7 +269,8 @@
 
   <form method="post">
     <p><input id="html" value="html格納" style="font:20pt MS ゴシック;width:200px; height:50px"type="submit" /></p>
-    <p><input id="entry" value="エントリー読み出し" type="submit" /></p>
+    <p><input id="entry" value="エントリー読み出しbox" type="submit" /></p>
+    <p><input id="under" value="エントリー読み出しhtml" type="submit" /></p>
 
     <p><input id="search" value="タイトル検索" type="submit" />
     <textarea name="srch" id="srch" cols="20" rows="1">検索文字</textarea></p>
