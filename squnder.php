@@ -5,6 +5,14 @@
 
   $result = $db->query('SELECT * FROM entries');
   while ($row = $result->fetchArray()) {
+//print_r("<p><input id=\"select1\" value=\"選択\" type=\"submit\" />");
+//print_r("<textarea name=\"delno\" id=\"delno\" cols=\"10\" rows=\"1\">".$row['id']."</textarea></p>");
+
+print_r("<input type=\"button\" value=\"id選択\" onclick=\"deleteText(".$row['id'].");\">");
+
+
+
+
     print_r($row['id']);
     print_r("   ");
     print_r($row['datex']);

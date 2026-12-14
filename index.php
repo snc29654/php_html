@@ -142,6 +142,29 @@
       });
       return false;
     });
+    $('#select1').click(function() {
+      var data = {
+        'request' : $('#request').val(),
+        'action' : $('#action').val(),        
+        'delno' : $('#delno').val(),
+
+
+    
+    };
+      $.ajax({
+        type: "POST",
+        url: "sqselect.php",
+        data: data,
+      }).success(function(data, dataType) {
+            var smp=document.getElementById("inbox");
+            smp.innerHTML = data;
+
+      }).error(function(XMLHttpRequest, textStatus, errorThrown) {
+        alert('Error : ' + errorThrown);
+      });
+      return false;
+    });
+
 
     $('#search').click(function() {
       var data = {
@@ -285,5 +308,16 @@
     <p><input id="random" value="ランダム"style="font:20pt MS ゴシック;width:200px; height:50px" type="submit" /></p>
      <p id="inbox"></p>
   </form>
+
+<script>
+
+function deleteText(no) {
+  let ta2 = document.getElementById("delno");
+  ta2.value = no;
+}
+
+</script>
+
+
 </body>
 </html>
