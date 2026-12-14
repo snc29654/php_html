@@ -314,6 +314,28 @@
 function deleteText(no) {
   let ta2 = document.getElementById("delno");
   ta2.value = no;
+
+
+     var data = {
+        'request' : $('#request').val(),
+        'action' : $('#action').val(),
+        'delno' : $('#delno').val(),
+
+
+
+    };
+      $.ajax({
+        type: "POST",
+        url: "sqselect.php",
+        data: data,
+      }).success(function(data, dataType) {
+            var smp=document.getElementById("inbox");
+            smp.innerHTML = data;
+
+      }).error(function(XMLHttpRequest, textStatus, errorThrown) {
+        alert('Error : ' + errorThrown);
+      });
+
 }
 
 </script>
