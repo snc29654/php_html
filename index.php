@@ -180,7 +180,7 @@
         url: "sqsrch.php",
         data: data,
       }).success(function(data, dataType) {
-	    //   document.getElementById( "request1" ).value = data ;
+	    //document.getElementById( "request1" ).value = data ;
             var smp=document.getElementById("inbox");
             smp.innerHTML = data;
 
@@ -331,6 +331,8 @@ function deleteText(no) {
         url: "sqselect.php",
         data: data,
       }).success(function(data, dataType) {
+               var smp=document.getElementById("request1");
+               smp.innerHTML = data;
             var smp=document.getElementById("inbox");
             smp.innerHTML = data;
 
