@@ -180,7 +180,9 @@
         url: "sqsrch.php",
         data: data,
       }).success(function(data, dataType) {
-	       document.getElementById( "request1" ).value = data ;
+	    //   document.getElementById( "request1" ).value = data ;
+            var smp=document.getElementById("inbox");
+            smp.innerHTML = data;
 
       }).error(function(XMLHttpRequest, textStatus, errorThrown) {
         alert('Error : ' + errorThrown);
