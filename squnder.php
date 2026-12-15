@@ -22,6 +22,7 @@ print_r("<input type=\"button\" value=\"id選択\" onclick=\"deleteText(".$row['
     print_r($row['url']);
     print_r("   ");
     print_r("<br>");
+    print_r("<br>");
     //print_r($row['htmls']);
     //print_r("   ");
     //print_r(mb_substr($row['body'],0, 30, "UTF-8"));
