@@ -298,7 +298,7 @@
     <p><input id="under" value="エントリー読み出しhtml" type="submit" /></p>
 
     <p><input id="search" value="タイトル検索" type="submit" />
-    <textarea name="srch" id="srch" cols="20" rows="1">検索文字</textarea></p>
+    <textarea name="srch" id="srch" cols="20" rows="1" placeholder="検索文字"></textarea></p>
 
 
     <p><textarea name="request" id="request" cols="80" rows="2" placeholder="URLを記述"></textarea></p>
