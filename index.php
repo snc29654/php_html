@@ -189,6 +189,29 @@
       });
       return false;
     });
+    $('#searchhtml').click(function() {
+      var data = {
+        'request' : $('#request').val(),
+        'action' : $('#action').val(),        
+        'srch' : $('#srch').val(),
+
+
+    
+    };
+      $.ajax({
+        type: "POST",
+        url: "sqshhtml.php",
+        data: data,
+      }).success(function(data, dataType) {
+	    //document.getElementById( "request1" ).value = data ;
+            var smp=document.getElementById("inbox");
+            smp.innerHTML = data;
+
+      }).error(function(XMLHttpRequest, textStatus, errorThrown) {
+        alert('Error : ' + errorThrown);
+      });
+      return false;
+    });
 
     $('#last').click(function() {
       var data = {
@@ -298,7 +321,8 @@
     <p><input id="under" value="エントリー読み出しhtml" type="submit" /></p>
 
     <p><input id="search" value="タイトル検索" type="submit" />
-    <textarea name="srch" id="srch" cols="20" rows="1" placeholder="検索文字"></textarea></p>
+    <input id="searchhtml" value="内容検索" type="submit" />
+    <textarea name="srch" id="srch" cols="40" rows="1" placeholder="検索文字"></textarea></p>
 
 
     <p><textarea name="request" id="request" cols="80" rows="2" placeholder="URLを記述"></textarea></p>

@@ -9,6 +9,7 @@
   //$string_srch="大雨";
 $keyword = 'テスト';
 $stmt = $db->prepare('SELECT * FROM entries WHERE titley LIKE :string_srch');
+//$stmt = $db->prepare('SELECT * FROM entries WHERE htmls LIKE :string_srch');
 $stmt->bindValue(':string_srch', '%' . $string_srch . '%', SQLITE3_TEXT);
 $result = $stmt->execute();
 
