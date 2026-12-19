@@ -1,7 +1,8 @@
 <?php
   header('Content-Type: text/plain; charset=UTF-8');
+  $dbname = $_POST['dbname'];
+  $db = new SQLite3($dbname);
 
-  $db = new SQLite3('db.sqlite3');
 
   $srch = $_POST['srch'];
   $string_srch = (string)$srch;

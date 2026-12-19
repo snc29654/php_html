@@ -1,7 +1,8 @@
 <?php
   header('Content-Type: text/plain; charset=UTF-8');
 $delno = (int)$_POST['delno'];
-  $db = new SQLite3('db.sqlite3');
+  $dbname = $_POST['dbname'];
+  $db = new SQLite3($dbname);
   $delno =$_POST['delno'];
   $body = $_POST['request'];
 // 1. プリペアドステートメントを準備

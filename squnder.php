@@ -1,7 +1,8 @@
 <?php
+  $dbname = $_POST['dbname'];
   header('Content-Type: text/plain; charset=UTF-8');
 
-  $db = new SQLite3('db.sqlite3');
+  $db = new SQLite3($dbname);
 
   $result = $db->query('SELECT * FROM entries');
   while ($row = $result->fetchArray()) {

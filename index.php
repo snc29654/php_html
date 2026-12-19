@@ -11,7 +11,7 @@
       var data = {
         'request' : $('#request').val(),
         'action' : $('#action').val(),
-    
+           'dbname' : $('#dbname').val(), 
     };
       $.ajax({
         type: "POST",
@@ -28,7 +28,7 @@
       var data = {
         'request' : $('#request').val(),
         'action' : $('#action').val(),
-    
+          'dbname' : $('#dbname').val(), 
     };
       $.ajax({
         type: "POST",
@@ -47,7 +47,7 @@
       var data = {
         'request' : $('#request').val(),
         'action' : $('#action').val(),
-    
+          'dbname' : $('#dbname').val(), 
     };
       $.ajax({
         type: "POST",
@@ -66,6 +66,7 @@
       var data = {
         'request' : $('#request').val(),
         'action' : $('#action').val(),
+        'dbname' : $('#dbname').val(),
     
     };
       $.ajax({
@@ -87,7 +88,7 @@
       var data = {
         'request' : $('#request').val(),
         'action' : $('#action').val(),
-    
+          'dbname' : $('#dbname').val(), 
     };
       $.ajax({
         type: "POST",
@@ -105,6 +106,7 @@
       var data = {
         'request' : $('#request').val(),
         'action' : $('#action').val(),
+        'dbname' : $('#dbname').val(),
     
     };
       $.ajax({
@@ -125,7 +127,7 @@
         'request' : $('#request').val(),
         'action' : $('#action').val(),        
         'delno' : $('#delno').val(),
-
+       'dbname' : $('#dbname').val(),
 
     
     };
@@ -147,7 +149,7 @@
         'request' : $('#request').val(),
         'action' : $('#action').val(),        
         'delno' : $('#delno').val(),
-
+       'dbname' : $('#dbname').val(),
 
     
     };
@@ -171,7 +173,7 @@
         'request' : $('#request').val(),
         'action' : $('#action').val(),        
         'srch' : $('#srch').val(),
-
+       'dbname' : $('#dbname').val(),
 
     
     };
@@ -194,7 +196,7 @@
         'request' : $('#request').val(),
         'action' : $('#action').val(),        
         'srch' : $('#srch').val(),
-
+       'dbname' : $('#dbname').val(),
 
     
     };
@@ -218,7 +220,7 @@
         'request' : $('#request').val(),
         'action' : $('#action').val(),        
         'delno' : $('#delno').val(),
-
+       'dbname' : $('#dbname').val(),
 
     
     };
@@ -242,7 +244,7 @@
         'request' : $('#request').val(),
         'action' : $('#action').val(),        
         'delno' : $('#delno').val(),
-
+       'dbname' : $('#dbname').val(),
 
     
     };
@@ -265,7 +267,7 @@
       var data = {
         'request' : $('#request').val(),
         'action' : $('#action').val(),
-    
+          'dbname' : $('#dbname').val(), 
     };
       $.ajax({
         type: "POST",
@@ -286,7 +288,7 @@
         'request' : $('#request').val(),
         'action' : $('#action').val(),
         'delno' : $('#delno').val(),
-    
+          'dbname' : $('#dbname').val(), 
     };
       $.ajax({
         type: "POST",
@@ -324,7 +326,8 @@
     <input id="searchhtml" value="内容検索" type="submit" />
     <textarea name="srch" id="srch" cols="40" rows="1" placeholder="検索文字"></textarea></p>
 
-
+    <p>db name</p>
+    <p><textarea name="dbname" id="dbname" cols="30" rows="2">db.sqlite3</textarea></p>
     <p><textarea name="request" id="request" cols="80" rows="2" placeholder="URLを記述"></textarea></p>
     <p><textarea name="request1" id="request1" cols="80" rows="30">読み出し領域</textarea></p>
     <p><input id="select" value="選択" type="submit" /></p>
@@ -346,7 +349,7 @@ function deleteText(no) {
         'request' : $('#request').val(),
         'action' : $('#action').val(),
         'delno' : $('#delno').val(),
-
+       'dbname' : $('#dbname').val(),
 
 
     };
